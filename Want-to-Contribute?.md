@@ -1,7 +1,7 @@
 ### Want to add a composition to the mod?
 
 1. First, add a player and seat them in the middle of the composition.
-2. Open `Debug Console` and run the code below, changing the fields of the first four lines.
+2. Open `Debug Console` and run the code below, changing the fields as necessary.
 
 ```sqf
    _nameOfCompositionFirstGroup = "JCC";   
