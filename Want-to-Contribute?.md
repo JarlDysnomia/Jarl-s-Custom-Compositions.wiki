@@ -6,7 +6,7 @@
 ```sqf
    _nameOfCompositionFirstGroup = "NAME_OF_COMPOSITION_CLASSNAME_HERE";   
    _nameOfCompositionSecondGroup = "Camps";    
-   _nameOfComposition = "ION_Camp_1";       
+   _nameOfComposition = "ION Camp 1";       
    _range = 500;                           
  
    _filterAmmoboxes = true;               
