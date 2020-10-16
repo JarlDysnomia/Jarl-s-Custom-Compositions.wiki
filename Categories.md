@@ -1,1 +1,4 @@
-# W.I.P
+# CATEGORIES
+* NATO
+* FIA
+* IDAP
