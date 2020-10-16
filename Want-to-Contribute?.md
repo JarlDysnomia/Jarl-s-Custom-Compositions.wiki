@@ -4,10 +4,10 @@
 2. Open `Debug Console` and run the code below, changing the fields of the first four lines.
 
 ```sqf
-   _nameOfCompositionFirstGroup = "NAME_OF_COMPOSITION_CLASSNAME_HERE";   
-   _nameOfCompositionSecondGroup = "Camps";    
+   _nameOfCompositionFirstGroup = "JCC";   
+   _nameOfCompositionSecondGroup = "Category";    
    _nameOfComposition = "ION Camp 1";       
-   _range = 500;                           
+   _range = 50;                           
  
    _filterAmmoboxes = true;               
  
@@ -74,15 +74,15 @@
 *What do they each mean?*
 
 ```sqf
-   _nameOfCompositionFirstGroup = "ionCamp1";   // Class-name of your composition.
-   _nameOfCompositionSecondGroup = "Camps";     // Category your composition belongs in.
-   _nameOfComposition = "ION Camp 1";           // Plain-text name of your composition.  
-   _range = 500;                                // Range that the script will copy objects within.
+   _nameOfCompositionFirstGroup = "JCC";     // Mod category. Do not change!
+   _nameOfCompositionSecondGroup = "NATO";   // Category your composition belongs in.
+   _nameOfComposition = "NATO Camp 1";       // Plain-text name of your composition.  
+   _range = 50;                              // Range that the script will copy objects within.
  
    _filterAmmoboxes = true;                     // Anything below and including this is not important.
 ```
 3.
-* **Class-name of your composition:** This is the class-name of your composition as seen in code. This should adhere to camelCase rules.
+* **Mod Category:** This is the name in-game for the mod. Do not change it!
 * **Category your composition belongs in:** This is the category your composition belongs in. See the Wiki Page on Categories to avoid adding your own.
 * **Plain-text name of your composition:** This should be the name of your composition as it appears in-game.
 * **Range that the script will copy objects within:** Self-explanatory. Adjust as necessary for bigger compositions. Preferably, **copy your maps on an empty terrain like VR**.
