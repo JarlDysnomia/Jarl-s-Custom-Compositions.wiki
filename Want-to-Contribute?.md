@@ -79,7 +79,7 @@
    _nameOfComposition = "NATO Camp 1";       // Plain-text name of your composition.  
    _range = 50;                              // Range that the script will copy objects within.
  
-   _filterAmmoboxes = true;                     // Anything below and including this is not important.
+   _filterAmmoboxes = true;                  // Use this to change whether or not you wish to save ammoboxes.
 ```
 3.
 * **Mod Category:** This is the name in-game for the mod. Do not change it!
