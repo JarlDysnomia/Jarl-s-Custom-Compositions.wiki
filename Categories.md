@@ -1,5 +1,8 @@
 # CATEGORIES
 * NATO
+* CSAT
+* AAF
 * FIA
-* IDAP
+* Syndikat
 * General
+* IDAP
